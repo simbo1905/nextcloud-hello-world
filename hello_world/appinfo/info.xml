@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+  <id>hello_world</id>
+  <name>Hello World</name>
+  <summary>A simple test app</summary>
+  <description>Just a test app to verify signing and installation.</description>
+  <version>0.0.1</version>
+  <licence>agpl</licence>
+  <author>Your Name</author>
+  <namespace>HelloWorld</namespace>
+  <category>customization</category>
+  <dependencies>
+    <nextcloud min-version="31" max-version="31"/>
+  </dependencies>
+</info>
